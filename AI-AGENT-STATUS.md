@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-ptx
 - **Description:** ptx(1)-compatible permuted index generator
-- **Implementation:** Rust crate — 2 source file(s), ~81 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~3534 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: add current working and connection status (2026-12-12)
+- **Last commit:** Implement faithful ptx(1) port: BRE engine + full option surface (2026-12-15)
 - **Working tree:** clean
 
 ## Connection status
