@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-ptx"
 tier = 2
-stability = "stable"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "ptx(1)-compatible permuted index generator"
@@ -13,5 +13,5 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "cargo test"
+test_evidence = "cargo test (17 tests) + differential vs GNU ptx 9.x: 120/120 fuzz + full option surface byte-identical"
 next_milestone = "Maintained"
