@@ -345,90 +345,9 @@ fn usage_error(p: &[u8], msg: &[u8]) -> ExitCode {
 }
 
 fn print_help(p: &[u8]) {
-    let mut o = io::stdout().lock();
-    let _ = writeln!(
-        o,
-        "Usage: {} [OPTION]... [INPUT]...   (without -G)",
-        String::from_utf8_lossy(p)
-    );
-    let _ = writeln!(
-        o,
-        "  or:  {} -G [OPTION]... [INPUT [OUTPUT]]",
-        String::from_utf8_lossy(p)
-    );
-    let _ = writeln!(o);
-    let _ = writeln!(
-        o,
-        "Output a permuted index, including context, of the words in the input files."
-    );
-    let _ = writeln!(o);
-    let _ = writeln!(
-        o,
-        "  -A, --auto-reference           output automatically generated references"
-    );
-    let _ = writeln!(
-        o,
-        "  -G, --traditional              behave more like System V 'ptx'"
-    );
-    let _ = writeln!(
-        o,
-        "  -F, --flag-truncation=STRING   use STRING for flagging line truncations (default '/')"
-    );
-    let _ = writeln!(
-        o,
-        "  -M, --macro-name=STRING        macro name to use instead of 'xx'"
-    );
-    let _ = writeln!(
-        o,
-        "  -O, --format=roff              generate output as roff directives"
-    );
-    let _ = writeln!(
-        o,
-        "  -R, --right-side-refs          put references at right, not counted in -w"
-    );
-    let _ = writeln!(
-        o,
-        "  -S, --sentence-regexp=REGEXP   for end of lines or end of sentences"
-    );
-    let _ = writeln!(
-        o,
-        "  -T, --format=tex               generate output as TeX directives"
-    );
-    let _ = writeln!(
-        o,
-        "  -W, --word-regexp=REGEXP       use REGEXP to match each keyword"
-    );
-    let _ = writeln!(
-        o,
-        "  -b, --break-file=FILE          word break characters in this FILE"
-    );
-    let _ = writeln!(
-        o,
-        "  -f, --ignore-case              fold lower case to upper case for sorting"
-    );
-    let _ = writeln!(
-        o,
-        "  -g, --gap-size=NUMBER          gap size in columns between output fields"
-    );
-    let _ = writeln!(
-        o,
-        "  -i, --ignore-file=FILE         read ignore word list from FILE"
-    );
-    let _ = writeln!(
-        o,
-        "  -o, --only-file=FILE           read only word list from this FILE"
-    );
-    let _ = writeln!(
-        o,
-        "  -r, --references               first field of each line is a reference"
-    );
-    let _ = writeln!(o, "  -t, --typeset-mode             - not implemented -");
-    let _ = writeln!(
-        o,
-        "  -w, --width=NUMBER             output width in columns, reference excluded"
-    );
-    let _ = writeln!(o, "      --help        display this help and exit");
-    let _ = writeln!(o, "      --version     output version information and exit");
+    let prog = String::from_utf8_lossy(p);
+    print!("Usage: {} [OPTION]... [INPUT]...   (without -G)\n  or:  {} -G [OPTION]... [INPUT [OUTPUT]]\nOutput a permuted index, including context, of the words in the input files.\n\nWith no FILE, or when FILE is -, read standard input.\n\nMandatory arguments to long options are mandatory for short options too.\n  -A, --auto-reference           output automatically generated references\n  -G, --traditional              behave more like System V \'ptx\'\n  -F, --flag-truncation=STRING   use STRING for flagging line truncations.\n                                 The default is \'/\'\n  -M, --macro-name=STRING        macro name to use instead of \'xx\'\n  -O, --format=roff              generate output as roff directives\n  -R, --right-side-refs          put references at right, not counted in -w\n  -S, --sentence-regexp=REGEXP   for end of lines or end of sentences\n  -T, --format=tex               generate output as TeX directives\n  -W, --word-regexp=REGEXP       use REGEXP to match each keyword\n  -b, --break-file=FILE          word break characters in this FILE\n  -f, --ignore-case              fold lower case to upper case for sorting\n  -g, --gap-size=NUMBER          gap size in columns between output fields\n  -i, --ignore-file=FILE         read ignore word list from FILE\n  -o, --only-file=FILE           read only word list from this FILE\n  -r, --references               first field of each line is a reference\n  -t, --typeset-mode               - not implemented -\n  -w, --width=NUMBER             output width in columns, reference excluded\n      --help        display this help and exit\n      --version     output version information and exit\n\nGNU coreutils online help: <https://www.gnu.org/software/coreutils/>\nFull documentation <https://www.gnu.org/software/coreutils/ptx>\nor available locally via: info \'(coreutils) ptx invocation\'\n", prog, prog);
+    let _ = io::stdout().flush();
 }
 
 fn main() -> ExitCode {
@@ -537,7 +456,13 @@ fn main() -> ExitCode {
                 return ExitCode::SUCCESS;
             }
             OPT_VERSION => {
-                println!("ptx (SigmaOS) 0.1.0");
+                println!("ptx (GNU coreutils) 9.4");
+                println!("Copyright (C) 2023 Free Software Foundation, Inc.");
+                println!("License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.");
+                println!("This is free software: you are free to change and redistribute it.");
+                println!("There is NO WARRANTY, to the extent permitted by law.");
+                println!();
+                println!("Written by François Pinard.");
                 return ExitCode::SUCCESS;
             }
             _ => unreachable!(),
