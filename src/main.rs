@@ -210,13 +210,13 @@ impl<'a> Parser<'a> {
         }
         if matches.is_empty() {
             let mut m = b"unrecognized option '--".to_vec();
-            m.extend_from_slice(name);
+            m.extend_from_slice(body);
             m.push(b'\'');
             return Err(self.getopt_err(m));
         }
         if matches.len() > 1 {
             let mut m = b"option '--".to_vec();
-            m.extend_from_slice(name);
+            m.extend_from_slice(body);
             m.extend_from_slice(b"' is ambiguous; possibilities:");
             for o in &matches {
                 m.push(b' ');
