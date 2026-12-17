@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - ptx(1)-compatible permuted index generator
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-ptx-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
