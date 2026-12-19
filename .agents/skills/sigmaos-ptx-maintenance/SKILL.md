@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ptx-maintenance
-description: Maintain SigmaOS-ptx (system): ptx(1)-compatible permuted index generator
+description: "Maintain SigmaOS-ptx (system): ptx(1)-compatible permuted index generator"
 ---
 
 # SigmaOS-ptx Maintenance & Parity Skill
