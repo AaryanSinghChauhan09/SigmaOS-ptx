@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-ptx
 - **Description:** ptx(1)-compatible permuted index generator
-- **Implementation:** Rust crate — 3 source file(s), ~3496 LOC
+- **Implementation:** Rust — 4 source file(s), ~3798 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** fix: match GNU getopt_long diagnostics for =arg option forms (2026-12-20)
