@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS ptx — produce a permuted index of file contents"
+description = "ptx(1)-compatible permuted index generator"
 license = "GPL-3.0-or-later"
 publish = false
 
