@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  ptx
+- Provides:  `ptx`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
