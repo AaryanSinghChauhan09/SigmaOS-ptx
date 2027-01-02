@@ -1,6 +1,7 @@
 ## SigmaOS-ptx
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-ptx — Development Plan
 - [ptx_Wiki](ptx_Wiki.md) — SigmaOS-ptx Component Wiki
 
 ## Fleet
